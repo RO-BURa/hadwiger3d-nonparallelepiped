@@ -21,6 +21,24 @@ dimension 3. Status as of 22 Dec 2026 (sources read by us):
 | c(K) <= 7 for non-parallelepipeds close to the cube in Banach-Mazur distance | Livshyts, Tikhomirov, DCG 63 (2020) |
 | c(K) = 8 iff parallelepiped, for K = conv(A u B), A, B flat | Wu, Zhang, He, CDM 17 (2022) |
 | a(K) >= 5 implies K is a parallelepiped or c(K) <= 7 | S. Wu, arXiv:2612.08811 |
+| c(K) = 8 iff parallelepiped, for K = conv(A u B), A, B in parallel planes | S. Wu, Y. Zhou, CDM 14 (2019) |
+| non-parallelepiped polytopes with at most 10 vertices: c <= 7 (Lean 4) | A. R. Pullagurla, preprint 3 Dec 2026 (decomposition.ai, Zenodo) |
+| o-symmetric polytopes with at most 12 vertices: c <= 6 | A. R. Pullagurla, preprint 27 Nov 2026 |
+| the shadow-length method cannot give 7 (10-vertex example; cylinder) | A. R. Pullagurla, Zenodo 10.5281/zenodo.24829821 (6 Dec 2026) |
+
+**Prior-art check (23 Dec 2026).** Several of our results overlap with the preprints above,
+found after the work was done:
+- Corollary 1.6(a) (at most 8 vertices) is contained in Pullagurla's 10-vertex theorem;
+  our proof is different (antipodality graph + Danzer-Grunbaum) and short. Corollary
+  1.6(b) adds only the 11-vertex case, and only conditionally on Wu.
+- Section 3 is not the first example against the shadow-length method; Pullagurla gave a
+  10-vertex example and the cylinder earlier. Our example additionally has a(T) = 4 with an
+  exact certificate.
+- Theorem 2.1 (bodies of revolution): the special cases conv(two parallel discs)
+  (cylinders, frustums) are covered by Wu-Zhou (2019); we did not find the general
+  statement. Two items could not be read because of fetch limits: the GitHub repository
+  LeeMarshall1113/hadwiger-equality-r3 and Zenodo record 25128978 (Schejter's three-disc
+  convex hull, illumination number six).
 
 Here a(K) is the largest number of pairwise antipodal points of K (x, y are antipodal if
 they lie on distinct parallel supporting planes). Since c(K) >= a(K) always, the

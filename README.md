@@ -21,11 +21,21 @@ p_D-length at least 27/5. Details: `note-en.md`.
 - 반대점 5개 이상(a(K) ≥ 5)인 볼록체는 Wu (arXiv:2612.08811, 2026-12)가 해결했다. 이 프리프린트는 읽고 받아들였을 뿐
   따로 검증하지 않았다. 아래 [조건부] 표시는 이 정리에 기댄다.
 
+## 선행 연구 확인 (2026-12-23)
+
+작업 뒤에 찾은 프리프린트와 겹치는 부분이 있다. 자세한 내용은 노트 0절.
+
+- 꼭짓점 10개 이하 다면체의 c ≤ 7은 A. R. Pullagurla가 2026-12-03에 Lean 4 검증과 함께 먼저 냈다. 그래서 따름정리 1.6(a)(8개 이하)는
+  새 결과가 아니고 다른 증명일 뿐이며, 1.6(b)에서 새로운 것은 Wu의 정리에 기댄 11개 경우뿐이다.
+- 그림자 곡선 길이 방법의 한계도 Pullagurla(Zenodo, 2026-12-06)가 먼저 보였다(꼭짓점 10개 예와 원기둥). 명제 3.1은 a = 4이고 정확 증명서가 있다는 점만 다르다.
+- 평행한 두 평면 위 볼록집합의 볼록 껍질(원기둥, 원뿔대 포함)은 Wu–Zhou(2019)가 해결했다. 회전체 일반 정리는 찾지 못했다.
+- 읽지 못한 것: GitHub 저장소 LeeMarshall1113/hadwiger-equality-r3, Zenodo 기록 25128978(가져오기 횟수 제한).
+
 ## 결과
 
 | 결과 | 상태 | 위치 |
 |---|---|---|
-| 꼭짓점 8개 이하(면 6개 이하) 다면체는 평행육면체가 아니면 c ≤ 7 | 증명 | 노트 1절, 따름정리 1.6(a) |
+| 꼭짓점 8개 이하(면 6개 이하) 다면체는 평행육면체가 아니면 c ≤ 7 (10개 이하는 Pullagurla가 먼저 증명) | 증명 | 노트 1절, 따름정리 1.6(a) |
 | 꼭짓점 11개 이하(면 7개 이하) 다면체는 평행육면체가 아니면 c ≤ 7 | 증명 [조건부: Wu] | 노트 1절, 따름정리 1.6(b) |
 | 일반 부등식 I(P) ≤ ⌊(n + α)/2⌋ (n 꼭짓점 수, α 서로 반대인 꼭짓점 최대 수) | 증명 | 정리 1.3 |
 | 회전체는 항상 c ≤ 6 (원기둥에서 6) | 증명 | 정리 2.1 |
@@ -78,3 +88,6 @@ a(K) ≤ 4인 일반 볼록체에서 c(K) ≤ 7은 증명하지 못했다(Wu의 
 - F. W. Levi, Überdeckung eines Eibereiches durch Parallelverschiebung seines offenen Kerns, Arch. Math. 6 (1955) 369–370.
 - K. Bezdek, M. A. Khan, The geometry of homothetic covering and illumination, arXiv:1602.06040.
 - I. Ivanov, Illuminating primitive polytopes, arXiv:2607.08944.
+- S. Wu, Y. Zhou, On the illumination of a class of convex bodies, Contrib. Discrete Math. 14 (2019).
+- A. R. Pullagurla, Non-parallelepiped polytopes in R^3 with at most 10 vertices are illuminated by 7 directions, preprint (2026-12-03).
+- A. R. Pullagurla, Notes on Hadwiger's illumination problem, Zenodo 10.5281/zenodo.24829821 (2026-12-06).
