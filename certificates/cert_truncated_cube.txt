@@ -1,0 +1,6 @@
+(1) 24 vertices, 14 facets, every vertex simple: OK
+faces: 74
+(2) a(T) = 4, e.g. faces [[(Fraction(-1, 1), Fraction(-1, 1), Fraction(-4, 5))], [(Fraction(-1, 1), Fraction(1, 1), Fraction(-4, 5))], [(Fraction(1, 1), Fraction(-1, 1), Fraction(-4, 5))], [(Fraction(1, 1), Fraction(1, 1), Fraction(-4, 5)), (Fraction(1, 1), Fraction(1, 1), Fraction(4, 5))]]
+(3) four directions illuminate every vertex, I(T) = 4: OK
+(4) minimum over all 128 sign patterns (feasible or not) of shadow p_D-length: 27/5
+ALL CHECKS PASSED
